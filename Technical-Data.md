@@ -91,3 +91,5 @@
 </tr>
 </tbody>
 </table>
+
+[Datasheet Download](http://www.roundsolutions.com/media/pdf/EXT-RPI-HAUPT_Datasheet_RaspberryPi_Extension_EN_v1.06.pdf)

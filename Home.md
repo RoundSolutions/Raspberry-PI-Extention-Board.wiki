@@ -1,3 +1,5 @@
+![](http://www.roundsolutions.com/media/image/thumbnail/aarlogic-raspberry-pi_EXT-RPI-GE910-QUAD_1_530x530.png)
+
 # Raspberry PI Extentsion Board
 
 This expansion card adds a 4G/3G/2G modem to the popular Raspberry Pi mini PC and makes it possible to communicate wirelessly via the cellular network.

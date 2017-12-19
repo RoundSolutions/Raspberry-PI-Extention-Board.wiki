@@ -21,3 +21,4 @@ To get you started, you can install an IoT / m2m specific SIM card. The SIM card
 
 Lean back and read the measured values and data on a DashBoard. This cloud database has been developed for both small and large companies and can be accessed via any browser-enabled device.
 
+http://www.roundsolutions.com/en/raspberry-pi-cellular-adapter/ 
